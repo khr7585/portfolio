@@ -734,3 +734,14 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+.form-status {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+.form-status.success {
+  color: #00e5a0;
+}
+.form-status.error {
+  color: #ff6b6b;
+}
