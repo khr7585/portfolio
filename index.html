@@ -15,7 +15,12 @@
     <title>Hemanth Reddy | Software Developer Portfolio</title>
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32.png"
+    />
     <link rel="icon" href="images/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
@@ -60,8 +65,8 @@
       <div class="nav-links">
         <a href="#about">about</a>
         <a href="#skills">skills</a>
-        <a href="#certifications">certifications</a>
         <a href="#projects">projects</a>
+        <a href="#certifications">certifications</a>
         <a href="#contact">contact</a>
       </div>
     </nav>
@@ -298,6 +303,130 @@
       </div>
     </section>
 
+    <section id="projects">
+      <span class="section-tag">PROJECTS</span>
+      <h2>what I've built</h2>
+      <div class="projects-grid">
+        <!-- 1. WhatsApp AI Assistant -->
+        <div class="project-card">
+          <img
+            src="images/whatsapp_dashboard.png"
+            alt="Dashboard of the WhatsApp AI shopkeeper assistant"
+            loading="lazy"
+            class="project-img"
+          />
+          <div class="proj-head">
+            <div class="proj-title">WhatsApp AI Assistant</div>
+          </div>
+          <p class="proj-desc">
+            A WhatsApp-based AI assistant that helps small shopkeepers record
+            sales, manage inventory, and handle daily shop operations through
+            text and voice messages. Supports Telugu, Hindi, and English. Backed
+            by FastAPI and MongoDB REST APIs with JWT authentication, plus a
+            React dashboard for sales reports, inventory monitoring, and
+            billing.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React.js</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">JWT</span>
+            <span class="tag">REST APIs</span>
+          </div>
+          <div class="proj-links">
+            <!-- TODO: replace with your real repo URL -->
+            <a
+              class="proj-link"
+              href="https://github.com/khr7585/whatsapp-ai-shopkeeper"
+              ><i class="ti ti-brand-github"></i> source</a
+            >
+            <a
+              class="proj-link"
+              href="https://whatsapp-ai-shopkeeper-frontend.onrender.com/"
+              ><i class="ti ti-external-link"></i> live</a
+            >
+          </div>
+        </div>
+
+        <!-- 2. Khr Fashions -->
+        <div class="project-card">
+          <img
+            src="images/fashionsite_dashboard.png"
+            alt="Dashboard of the WhatsApp AI shopkeeper assistant"
+            loading="lazy"
+            class="project-img"
+          />
+          <div class="proj-head">
+            <div class="proj-title">Khr Fashions</div>
+          </div>
+          <p class="proj-desc">
+            A responsive full-stack e-commerce website with product browsing,
+            dynamic product pages, live search, category filtering, and a
+            persistent cart and wishlist. Includes user registration, login,
+            email verification, and password recovery with Redis-based sessions,
+            plus a multi-step checkout using Razorpay and transactional emails
+            via Nodemailer.
+          </p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Razorpay</span>
+            <!-- <span class="tag">Nodemailer</span> -->
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="https://github.com/khr7585/fashion-site"
+              ><i class="ti ti-brand-github"></i> source</a
+            >
+            <a class="proj-link" href="https://khr7585.github.io/fashion-site"
+              ><i class="ti ti-external-link"></i> live</a
+            >
+          </div>
+        </div>
+
+        <!-- 3. DevForge AI -->
+        <div class="project-card">
+          <img
+            src="images/dev_loginpage.png"
+            alt="Dashboard of the WhatsApp AI shopkeeper assistant"
+            loading="lazy"
+            class="project-img"
+          />
+          <div class="proj-head">
+            <div class="proj-title">DevForge AI</div>
+          </div>
+          <p class="proj-desc">
+            A full-stack AI app that generates starter project repositories from
+            a prompt, using the Groq API (Llama 3.3 70B). Users sign up and log
+            in with JWT authentication, preview generated code in a file-tree
+            explorer, search their project history, and download any project as
+            a ZIP. Built with a FastAPI and SQLAlchemy backend and a React
+            (Vite) frontend.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React.js</span>
+            <span class="tag">SQLAlchemy</span>
+            <span class="tag">Groq API</span>
+            <span class="tag">JWT</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="https://github.com/khr7585/dev.forge"
+              ><i class="ti ti-brand-github"></i> source</a
+            >
+            <a class="proj-link" href="https://devforge-anc.pages.dev"
+              ><i class="ti ti-external-link"></i> live</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="certifications">
       <span class="section-tag">CERTIFICATIONS</span>
       <h2>certifications & experience</h2>
@@ -436,112 +565,6 @@
             "
           >
             2025
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <span class="section-tag">PROJECTS</span>
-      <h2>what I've built</h2>
-      <div class="projects-grid">
-        <!-- 1. WhatsApp AI Assistant -->
-        <div class="project-card">
-          <div class="proj-head">
-            <div class="proj-title">WhatsApp AI Assistant</div>
-          </div>
-          <p class="proj-desc">
-            A WhatsApp-based AI assistant that helps small shopkeepers record
-            sales, manage inventory, and handle daily shop operations through
-            text and voice messages. Supports Telugu, Hindi, and English. Backed
-            by FastAPI and MongoDB REST APIs with JWT authentication, plus a
-            React dashboard for sales reports, inventory monitoring, and
-            billing.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">React.js</span>
-            <span class="tag">MongoDB</span>
-            <span class="tag">JWT</span>
-            <span class="tag">REST APIs</span>
-          </div>
-          <div class="proj-links">
-            <!-- TODO: replace with your real repo URL -->
-            <a
-              class="proj-link"
-              href="https://github.com/khr7585/whatsapp-ai-shopkeeper"
-              ><i class="ti ti-brand-github"></i> source</a
-            >
-            <a
-              class="proj-link"
-              href="https://whatsapp-ai-shopkeeper-frontend.onrender.com/"
-              ><i class="ti ti-external-link"></i> live</a
-            >
-          </div>
-        </div>
-
-        <!-- 2. Khr Fashions -->
-        <div class="project-card">
-          <div class="proj-head">
-            <div class="proj-title">Khr Fashions</div>
-          </div>
-          <p class="proj-desc">
-            A responsive full-stack e-commerce website with product browsing,
-            dynamic product pages, live search, category filtering, and a
-            persistent cart and wishlist. Includes user registration, login,
-            email verification, and password recovery with Redis-based sessions,
-            plus a multi-step checkout using Razorpay and transactional emails
-            via Nodemailer.
-          </p>
-          <div class="tag-row">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Express.js</span>
-            <span class="tag">Redis</span>
-            <span class="tag">Razorpay</span>
-            <!-- <span class="tag">Nodemailer</span> -->
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/khr7585/fashion-site"
-              ><i class="ti ti-brand-github"></i> source</a
-            >
-            <a class="proj-link" href="https://khr7585.github.io/fashion-site"
-              ><i class="ti ti-external-link"></i> live</a
-            >
-          </div>
-        </div>
-
-        <!-- 3. DevForge AI -->
-        <div class="project-card">
-          <div class="proj-head">
-            <div class="proj-title">DevForge AI</div>
-          </div>
-          <p class="proj-desc">
-            A full-stack AI app that generates starter project repositories from
-            a prompt, using the Groq API (Llama 3.3 70B). Users sign up and log
-            in with JWT authentication, preview generated code in a file-tree
-            explorer, search their project history, and download any project as
-            a ZIP. Built with a FastAPI and SQLAlchemy backend and a React
-            (Vite) frontend.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">React.js</span>
-            <span class="tag">SQLAlchemy</span>
-            <span class="tag">Groq API</span>
-            <span class="tag">JWT</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/khr7585/dev.forge"
-              ><i class="ti ti-brand-github"></i> source</a
-            >
-            <a class="proj-link" href="https://devforge-anc.pages.dev"
-              ><i class="ti ti-external-link"></i> live</a
-            >
           </div>
         </div>
       </div>
